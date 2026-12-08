@@ -10,3 +10,5 @@ Bài thực hành về hàm băm trong học phần An toàn bảo mật hệ th
 ## Tác giả
 
 Lê Công Đạt
+
+## Linkyoutube : https://youtu.be/JBG5GDLMUYQ
